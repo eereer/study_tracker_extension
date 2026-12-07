@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Semester OS Brightspace Sync</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <div class="logo">SO</div>
+        <div>
+          <h1>Semester OS Sync</h1>
+          <p>Brightspace / WMU Elearning</p>
+        </div>
+      </header>
+
+      <section class="form-group">
+        <label for="server-url">Semester OS Server URL</label>
+        <input
+          id="server-url"
+          type="url"
+          placeholder="http://localhost:3002"
+          autocomplete="off"
+        />
+      </section>
+
+      <section class="form-group">
+        <label for="api-key">Sync API Key</label>
+        <div class="key-row">
+          <input
+            id="api-key"
+            type="password"
+            placeholder="sos_..."
+            autocomplete="off"
+          />
+          <button id="toggle-key" type="button" class="btn-secondary">Show</button>
+        </div>
+      </section>
+
+      <div class="actions">
+        <button id="save-btn" type="button" class="btn-secondary">Save Settings</button>
+        <button id="sync-btn" type="button" class="btn-primary">Sync Brightspace Now</button>
+      </div>
+
+      <section id="status-box" class="status-box" aria-live="polite">
+        <div id="status-text">Ready to sync from an open Brightspace tab.</div>
+        <div id="last-sync" class="last-sync"></div>
+      </section>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
