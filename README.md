@@ -2,6 +2,8 @@
 
 Companion cross-browser (**Chrome / Edge / Brave** & **Firefox**) **Manifest V3** extension for [**Semester OS (`study_tracker`)**](https://github.com/eereer/study_tracker).
 
+> *Note: This project is vibecoded.*
+
 With one click on an active WMU Elearning (Brightspace D2L) tab, it reads your enrolled courses, dropbox assignments, quizzes, and dated content topics using your existing browser session and syncs them into Semester OS's **48-Hour Buffer Engine**.
 
 ---
